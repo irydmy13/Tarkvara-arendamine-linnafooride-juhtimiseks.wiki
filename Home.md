@@ -1,4 +1,4 @@
-# Tere tulemast! Wiki lehele
+# Tere tulemast Wiki lehele!
 - [1. Projekti ülevaade](https://github.com/irydmy13/Tarkvara-arendamine-linnafooride-juhtimiseks/wiki/1.-Projekti-%C3%9Clevaade)
 - [2. Arhitektuur](#)
 - [3. Riskianalüüs](#)
